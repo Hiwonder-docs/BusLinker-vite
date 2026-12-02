@@ -51,7 +51,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
       width: "368",
       src: _imports_8,
       class: "common_img",
-      style: { "width": "300px" }
+      style: { "width": "300px", "aspect-ratio": "368 / 470" }
     }, null, -1)),
     createVNode(_component_center, null, {
       default: withCtx(() => [..._cache[1] || (_cache[1] = [
@@ -65,7 +65,7 @@ function _sfc_render(_ctx, _cache, $props, $setup, $data, $options) {
       width: "368",
       src: _imports_8,
       class: "common_img",
-      style: { "width": "300px" }
+      style: { "width": "300px", "aspect-ratio": "368 / 470" }
     }, null, -1)),
     createVNode(_component_center, null, {
       default: withCtx(() => [..._cache[2] || (_cache[2] = [
